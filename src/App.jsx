@@ -1,10 +1,10 @@
 import { useState, useCallback } from "react";
 import GlobalStyles       from "./styles/GlobalStyles";
-import HomePage           from "./pages/HomePage";
-import ResultsPage        from "./pages/ResultsPage";
-import DetailPage         from "./pages/DetailPage";
-import ClaimPage          from "./pages/ClaimPage";
-import CreatePostPage     from "./pages/CreatePostPage";
+import HomePage           from "./Pages/HomePage";
+import ResultsPage        from "./Pages/ResultsPage";
+import DetailPage         from "./Pages/DetailPage";
+import ClaimPage          from "./Pages/ClaimPage";
+import CreatePostPage     from "./Pages/CreatePostPage";
 
 const INITIAL = {
   screen:      "home",
